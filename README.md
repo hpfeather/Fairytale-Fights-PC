@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Fairytale Fights PC" width="100%" />
+  <img src="https://github.com/user-attachments/assets/e73efbf8-0c2b-460f-b1a8-fe66c5e03a9c" alt="Fairytale Fights PC" width="100%" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ So this is a native Windows version of the Xbox 360 game. It isn't an emulator: 
 
 **You don't have to use any of that.** The original game is still here, and you can play it exactly as it was, or as it was but sharp and at 60 FPS. [You choose in the launcher.](#three-ways-to-play)
 
-![Before and after](docs/before_after.jpg)
+![Before and after](https://github.com/user-attachments/assets/589941ed-a80e-4dd7-8dae-7fc7c41d3f47)
 
 ## Installing it
 
@@ -50,7 +50,7 @@ In the two vanilla modes, none of our combat changes are loaded at all. You can 
 
 ### A fighting system with some depth
 
-![Combat](docs/combat.jpg)
+![Combat](https://github.com/user-attachments/assets/0976394e-0bb6-40ed-8619-24293f34a265)
 
 - Light and heavy attacks, launchers, air combos, dodges, blocks and parries, and lock-on.
 - **Posture.** Enemies and bosses have a guard you can break. Do it and you can execute them.
@@ -60,7 +60,7 @@ In the two vanilla modes, none of our combat changes are loaded at all. You can 
 - **Awakening**: with a full glory gauge, the world turns into an ink drawing and you cut through everything in it.
 - **Style ranks**, from D to S. Vary your moves and you earn more gold.
 
-![Awakening](docs/awakening.jpg)
+![Awakening](https://github.com/user-attachments/assets/2765d5fa-1bdb-4c91-bd10-4cecededd2b0)
 
 ### Bosses worth fighting
 
@@ -70,7 +70,7 @@ Each boss keeps its original arena and scenes, but now has attacks you can read,
 
 The original camera runs on rails and stays far away. You can now walk through these levels from behind your character. Since they were never meant to be seen from there, a lot of scenery had to be completed.
 
-![Levels](docs/worlds.jpg)
+![Levels](https://github.com/user-attachments/assets/052647aa-8285-49f3-872a-e5f9677b9276)
 
 ### Online co-op for two
 
@@ -78,13 +78,13 @@ Invite a friend with a code, look for a partner, or play on your local network. 
 
 It works in the vanilla modes too. Both players need the same version of the game.
 
-![A boss, and two players on the same enemy](docs/boss_coop.jpg)
+![A boss, and two players on the same enemy](https://github.com/user-attachments/assets/0c21fe73-bce5-44c2-9068-57c34c8ec96c)
 
 ### 36 outfits
 
 Nine for each of the four heroes, bought with the gold you earn in the game. They only change how you look.
 
-![Some of the outfits](docs/outfits.jpg)
+![Some of the outfits](https://github.com/user-attachments/assets/6b57c10d-6d09-4688-88a5-6a7a812c53af)
 
 ### And the picture
 
