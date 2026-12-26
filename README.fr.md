@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/banner.png" alt="Fairytale Fights PC" width="100%" />
+  <img src="https://github.com/user-attachments/assets/e73efbf8-0c2b-460f-b1a8-fe66c5e03a9c" alt="Fairytale Fights PC" width="100%" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Voici donc une version Windows native du jeu Xbox 360. Ce n'est pas un émulateu
 
 **Rien de tout ça n'est obligatoire.** Le jeu d'origine est toujours là : vous pouvez y jouer tel quel, ou tel quel mais net et à 60 images par seconde. [Ça se choisit dans le launcher.](#trois-façons-de-jouer)
 
-![Avant et après](docs/before_after.jpg)
+![Avant et après](https://github.com/user-attachments/assets/589941ed-a80e-4dd7-8dae-7fc7c41d3f47)
 
 ## Installer le jeu
 
@@ -50,7 +50,7 @@ Dans les deux modes vanilla, aucun de nos changements de combat n'est chargé. O
 
 ### Un combat qui a de la profondeur
 
-![Combat](docs/combat.jpg)
+![Combat](https://github.com/user-attachments/assets/0976394e-0bb6-40ed-8619-24293f34a265)
 
 - Attaques légères et lourdes, projections, combos en l'air, esquives, garde et parade, verrouillage de cible.
 - **La posture.** Les ennemis et les boss ont une garde que l'on peut briser. Une fois brisée, on peut les exécuter.
@@ -60,7 +60,7 @@ Dans les deux modes vanilla, aucun de nos changements de combat n'est chargé. O
 - **L'Éveil** : jauge de gloire pleine, le monde devient un dessin à l'encre et on coupe tout ce qui s'y trouve.
 - **Des rangs de style**, de D à S. Plus on varie ses coups, plus on gagne d'or.
 
-![L'Éveil](docs/awakening.jpg)
+![L'Éveil](https://github.com/user-attachments/assets/2765d5fa-1bdb-4c91-bd10-4cecededd2b0)
 
 ### Des boss qui valent le combat
 
@@ -70,7 +70,7 @@ Chaque boss garde son arène et ses scènes d'origine, mais ses attaques se lise
 
 La caméra d'origine est sur rails et reste loin. On peut maintenant parcourir les niveaux derrière son personnage. Comme ils n'ont jamais été faits pour être vus de là, il a fallu compléter beaucoup de décors.
 
-![Niveaux](docs/worlds.jpg)
+![Niveaux](https://github.com/user-attachments/assets/052647aa-8285-49f3-872a-e5f9677b9276)
 
 ### La coopération en ligne à deux
 
@@ -78,13 +78,13 @@ Invitez un ami avec un code, cherchez un partenaire, ou jouez sur votre réseau 
 
 Cela marche aussi dans les modes vanilla. Les deux joueurs doivent avoir la même version du jeu.
 
-![Un boss, et deux joueurs sur le même ennemi](docs/boss_coop.jpg)
+![Un boss, et deux joueurs sur le même ennemi](https://github.com/user-attachments/assets/0c21fe73-bce5-44c2-9068-57c34c8ec96c)
 
 ### 36 costumes
 
 Neuf pour chacun des quatre héros, à acheter avec l'or gagné dans le jeu. Ils ne changent que l'apparence.
 
-![Quelques costumes](docs/outfits.jpg)
+![Quelques costumes](https://github.com/user-attachments/assets/6b57c10d-6d09-4688-88a5-6a7a812c53af)
 
 ### Et l'image
 
