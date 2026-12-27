@@ -119,11 +119,14 @@ On the keyboard: **Esc / F1** opens the graphics menu, **Alt + Enter** switches 
 
 I build and test this on a Ryzen 7 3800X with an RTX 2070 SUPER. At 1440p it holds 60 FPS nearly all the time, with short dips in the biggest fights. I don't have other machines to test on, so if yours is very different, I'd love to know how it runs. If it struggles, choose **1080p Smooth** in the launcher first.
 
-## What isn't perfect
+## What isn't perfect yet
 
-- The very first time you visit a place, the game may stutter a little while it prepares its effects. It's smoother after that.
-- Online co-op is recent. It has been tested a lot on one PC with a simulated slow connection, much less between two real homes.
-- The added scenery is only there with the third-person camera, and you may still find an odd corner.
+* **Online co-op:** It is recent. It has been tested a lot on one PC with a simulated slow connection, much less between two real homes.
+* **Added scenery:** It is only there with the third-person camera, and you may still find an odd corner.
+* **Full playthrough & softlocks:** I haven't been able to playtest the entire game from start to finish yet, so softlocks or unexpected bugs are still possible. I would have loved to wait until everything was spotless before releasing a first version, but rather than keeping people waiting forever, I decided to put this imperfect build out there so you can play it now (and report anything you run into!).
+* **Progression balance:** The progression system (gold earnings, skill prices, and overall pacing) probably isn't well balanced yet. It will take a few updates and player feedback to really dial it in.
+* **Enemy archetypes & bosses:** The new enemy archetype system and boss reworks are still pretty basic and need more work. So far, most of the time went into building a solid, fun combat system and reworking the entire game visually so it holds up properly in third-person.
+
 
 ## Found a bug?
 
