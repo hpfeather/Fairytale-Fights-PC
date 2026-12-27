@@ -6,7 +6,7 @@
   <a href="https://github.com/hpfeather/Fairytale-Fights-PC/releases/latest"><img src="https://img.shields.io/badge/Download-the%20launcher-E63956?style=for-the-badge" alt="Download the launcher" /></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2EC4B6?style=for-the-badge" alt="Windows 10 / 11" />
   <a href="https://discord.gg/Ba3X9e8jgJ">
-  <img src="https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <img src="https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
 
 </p>
 
