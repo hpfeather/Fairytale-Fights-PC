@@ -111,6 +111,9 @@ A controller is strongly recommended. Xbox, DualSense, DualShock 4 and most othe
 | RB | R1 | Pick up or throw a weapon |
 | RT | R2 | Hold: Free Blade. Tap with a full gauge: Awakening |
 | Right stick, R3 | Right stick, R3 | Camera, lock-on |
+| Back+R3 | Select/Share+R3 | Switch Camera, TPS/Original |
+| Back+X | Select/Share+□ | Open multiplayer menu |
+| Back+Y | Select/Share+△ | Open Graphics Menu |
 
 On the keyboard: **Esc / F1** opens the graphics menu, **Alt + Enter** switches between window and full screen, **F6** records a video, **F9** reports a bug.
 
