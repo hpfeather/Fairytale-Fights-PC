@@ -10,6 +10,10 @@
 
 </p>
 
+> [!NOTE]
+> **About AI usage:** A large part of the code for this solo fan project was written with AI assistance. At its core, it is **purely human creativity brought to life with AI-powered engineering** — every gameplay idea, direction, and detail is mine, and every single change, fix, and update is tested and re-tested by hand in-game before release.
+
+
 # Fairytale Fights, on PC
 
 *Fairytale Fights* came out in 2009 on Xbox 360 and PlayStation 3. A PC version was announced, then never came out. It's a strange, bloody, very funny little brawler, and I didn't want it to stay stuck on old consoles.
