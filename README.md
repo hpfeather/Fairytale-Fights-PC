@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://github.com/hpfeather/Fairytale-Fights-PC/releases/latest"><img src="https://img.shields.io/badge/Download-the%20launcher-E63956?style=for-the-badge" alt="Download the launcher" /></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-2EC4B6?style=for-the-badge" alt="Windows 10 / 11" />
-  <a href="README.fr.md"><img src="https://img.shields.io/badge/Lire%20en-fran%C3%A7ais-8B5CF6?style=for-the-badge" alt="Lire en français" /></a>
+  [![Discord](https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Ba3X9e8jgJ)
+
 </p>
 
 # Fairytale Fights, on PC
@@ -134,6 +135,13 @@ A sentence saying where you were and what you were doing helps more than you'd t
 This is a free fan project. It has no link with the game's developers, publisher or rights holders, and *Fairytale Fights* and its characters belong to their owners. It is not for sale.
 
 The game itself is not provided: you need your own copy, and questions about where to find one won't be answered here. Some optional extras, such as the HD textures and the outfits, are built on top of the original artwork.
+
+## Community
+
+Have questions, need help setting up the game, or looking for a co-op partner? Join us on Discord!
+
+[![Discord](https://img.shields.io/badge/Discord-Join%20Fairytale%20Fights%20PC-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Ba3X9e8jgJ)
+
 
 ## Thanks
 
