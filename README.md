@@ -11,7 +11,7 @@
 </p>
 
 > [!NOTE]
-> **About AI usage:** A large part of the code for this solo fan project was written with AI assistance. At its core, it is **purely human creativity brought to life with AI-powered engineering** — every gameplay idea, direction, and detail is mine, and every single change, fix, and update is tested and re-tested by hand in-game before release.
+> **About AI usage:** A large part of the code for this solo fan project was written with AI assistance. At its core, it is **purely human creativity brought to life with AI-powered engineering**, every gameplay idea, direction, and detail is mine, and every single change, fix, and update is tested and re-tested by hand in-game before release.
 
 
 # Fairytale Fights, on PC
